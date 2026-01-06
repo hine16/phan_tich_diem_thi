@@ -1,0 +1,6 @@
+- Mã số : bắt đầu = 9TKxxx, các mã số ko đc trùng nhau
+- Họ và Tên : chứa chữ cái + khoảng trắng, ko chứa kí tự đặc biệt 
+- Ngày sinh : định dạng dd/mm/yyyy
+- Trường,Lớp
+- Điểm 1,Điểm 2,Điểm 3 : lấy 2 chữ 
+- điểm tổng = điểm 1 + điểm 2 + điểm 3 / 3 => lấy 2 chữ số hàng thập phân 
