@@ -3,4 +3,5 @@
 - Ngày sinh : định dạng dd/mm/yyyy
 - Trường,Lớp
 - Điểm 1,Điểm 2,Điểm 3 : lấy 2 chữ 
-- điểm tổng = điểm 1 + điểm 2 + điểm 3 / 3 => lấy 2 chữ số hàng thập phân 
+- điểm tổng = điểm 1 + điểm 2 + điểm 3 / 3 => lấy 2 chữ số hàng thập phân
+- manual testing : https://docs.google.com/spreadsheets/d/1FrB3Bjfl4prKdA9yyfcTzcJ4wPFcSpJcGqqwIca3Oog/edit?usp=sharing
